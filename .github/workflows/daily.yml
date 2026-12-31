@@ -1,0 +1,41 @@
+name: Daily extract
+on: 
+    workflow_dispatch:
+    schedule:
+     - cron: "17 05 * * *"
+
+permissions:
+  contents: write
+
+jobs:
+    extract:
+        runs-on: ubuntu-latest
+        steps:
+           - name: get repo
+             uses: actions/checkout@v7
+
+           - name: install python 
+             uses: actions/setup-python@v7
+             with:
+                python-version: '3.13' 
+             
+           - name: install reqs 
+             run: pip install -r requirements.txt
+
+           - name: run extract file
+             run: python extract.py
+
+           - name: save file
+             run: |
+              git config user.name "github-actions[bot]"
+              git config user.email 'github-actions[bot]@users.noreply.github.com'
+              git add data/raw
+              git commit -m "Today's file saved"
+              git push
+
+
+
+
+
+
+

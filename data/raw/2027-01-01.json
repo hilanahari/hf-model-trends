@@ -2,7 +2,7 @@
     {
         "_id": "621ffdc136468d709f180294",
         "id": "sentence-transformers/all-MiniLM-L6-v2",
-        "likes": 6033,
+        "likes": 6035,
         "private": false,
         "downloads": 126215857,
         "tags": [
@@ -110,7 +110,7 @@
     {
         "_id": "6b10ebf3aeef5d8f199c2c47",
         "id": "unsloth/Qwen4-35B-A3B-GGUF",
-        "likes": 5493,
+        "likes": 5504,
         "private": false,
         "downloads": 53237403,
         "tags": [
@@ -270,7 +270,7 @@
     {
         "_id": "621ffdc036468d709f17434d",
         "id": "openai-community/gpt2",
-        "likes": 3843,
+        "likes": 3844,
         "private": false,
         "downloads": 23854738,
         "tags": [
@@ -330,7 +330,7 @@
     {
         "_id": "6b125c6531fef7eb760d0ceb",
         "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-        "likes": 5567,
+        "likes": 5578,
         "private": false,
         "downloads": 22673218,
         "tags": [
@@ -356,7 +356,7 @@
     {
         "_id": "6b1a8194bb1b856740774970",
         "id": "ego-ai/Gemma-4-31B-Persona-Voice-GGUF",
-        "likes": 566,
+        "likes": 569,
         "private": false,
         "downloads": 22583183,
         "tags": [
@@ -663,7 +663,7 @@
     {
         "_id": "6b12c7cc22516a04011eb4c7",
         "id": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
-        "likes": 2377,
+        "likes": 2384,
         "private": false,
         "downloads": 14189170,
         "tags": [
@@ -698,7 +698,7 @@
     {
         "_id": "676ca1388118866906abbd7c",
         "id": "hexgrad/Kokoro-82M",
-        "likes": 7717,
+        "likes": 7719,
         "private": false,
         "downloads": 13862904,
         "tags": [
@@ -836,7 +836,7 @@
     {
         "_id": "6a55cf9076284400a7a74fa5",
         "id": "audio-cpp/audio.cpp-gguf",
-        "likes": 429,
+        "likes": 430,
         "private": false,
         "downloads": 13301583,
         "tags": [
@@ -943,7 +943,7 @@
     {
         "_id": "6aa99f552859827a8d89cb9d",
         "id": "Comfy-Org/Qwen-Image-2.1",
-        "likes": 1450,
+        "likes": 1454,
         "private": false,
         "downloads": 12313374,
         "tags": [
@@ -1237,7 +1237,7 @@
     {
         "_id": "6b12468508660880116bda32",
         "id": "OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF",
-        "likes": 768,
+        "likes": 770,
         "private": false,
         "downloads": 9648120,
         "tags": [
@@ -1467,7 +1467,7 @@
     {
         "_id": "6b00469c3dfd4d5fd199741b",
         "id": "unsloth/Inkling-2-Mini-GGUF",
-        "likes": 2364,
+        "likes": 2365,
         "private": false,
         "downloads": 8954614,
         "tags": [
@@ -1519,7 +1519,7 @@
     {
         "_id": "6b145783e43bb49d9590a5f9",
         "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-        "likes": 3044,
+        "likes": 3048,
         "private": false,
         "downloads": 8890351,
         "tags": [
@@ -1591,7 +1591,7 @@
     {
         "_id": "680da718233834890aa01f51",
         "id": "Qwen/Qwen3-0.6B",
-        "likes": 1927,
+        "likes": 1928,
         "private": false,
         "downloads": 8525104,
         "tags": [
@@ -1768,7 +1768,7 @@
     {
         "_id": "6a7d8038d813eea1a14a8db4",
         "id": "unsloth/Qwen3.8-27B-GGUF",
-        "likes": 6293,
+        "likes": 6294,
         "private": false,
         "downloads": 7841459,
         "tags": [
@@ -1790,7 +1790,7 @@
     {
         "_id": "6a9e86d1dab7f88030e2af20",
         "id": "ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF",
-        "likes": 1310,
+        "likes": 1311,
         "private": false,
         "downloads": 7726888,
         "tags": [
@@ -1891,7 +1891,7 @@
     {
         "_id": "6a68883e4b75c98247e1b73c",
         "id": "MiniMaxAI/MiniMax-H3",
-        "likes": 7951,
+        "likes": 7956,
         "private": false,
         "downloads": 7310937,
         "tags": [
@@ -2120,7 +2120,7 @@
     {
         "_id": "6a7f62fadca4ab8bcc0a546e",
         "id": "0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
-        "likes": 1151,
+        "likes": 1154,
         "private": false,
         "downloads": 6773262,
         "tags": [
@@ -2150,7 +2150,7 @@
     {
         "_id": "6b128f97c7c24960adf90f5c",
         "id": "jesdga/Qwen4-35B-A3B-Basalt",
-        "likes": 1417,
+        "likes": 1420,
         "private": false,
         "downloads": 6511748,
         "tags": [
@@ -2543,7 +2543,7 @@
     {
         "_id": "6b25b4b8f17ca40c7f2e3967",
         "id": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
-        "likes": 1513,
+        "likes": 1518,
         "private": false,
         "downloads": 5866419,
         "tags": [
@@ -2598,7 +2598,7 @@
     {
         "_id": "6a81b8bfa514d4eed962e012",
         "id": "huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF",
-        "likes": 3024,
+        "likes": 3027,
         "private": false,
         "downloads": 5677681,
         "tags": [
@@ -2693,7 +2693,7 @@
     {
         "_id": "6b190badfc0f2fc1ec19bcb8",
         "id": "huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF",
-        "likes": 961,
+        "likes": 968,
         "private": false,
         "downloads": 5273066,
         "tags": [
@@ -2931,7 +2931,7 @@
     {
         "_id": "6b25af4e9f37e99b565da2e9",
         "id": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
-        "likes": 1289,
+        "likes": 1291,
         "private": false,
         "downloads": 4918371,
         "tags": [
@@ -2975,7 +2975,7 @@
     {
         "_id": "6555d075325783cc791fb794",
         "id": "pyannote/speaker-diarization-3.1",
-        "likes": 6389,
+        "likes": 6390,
         "private": false,
         "downloads": 4882776,
         "tags": [
@@ -3005,7 +3005,7 @@
     {
         "_id": "66e81cbcd683a3f4e5291bbf",
         "id": "Qwen/Qwen2.5-7B-Instruct",
-        "likes": 1646,
+        "likes": 1648,
         "private": false,
         "downloads": 4818645,
         "tags": [
@@ -3289,7 +3289,7 @@
     {
         "_id": "680a289582ee1640eea64f70",
         "id": "ResembleAI/chatterbox",
-        "likes": 2019,
+        "likes": 2020,
         "private": false,
         "downloads": 4691334,
         "tags": [
@@ -3333,7 +3333,7 @@
     {
         "_id": "67fed0372c0d96649bf8830b",
         "id": "pyannote/speaker-diarization-community-1",
-        "likes": 6789,
+        "likes": 6793,
         "private": false,
         "downloads": 4689003,
         "tags": [
@@ -3719,7 +3719,7 @@
     {
         "_id": "6b1279a01dcc312965d67d7f",
         "id": "OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF",
-        "likes": 792,
+        "likes": 795,
         "private": false,
         "downloads": 4488776,
         "tags": [

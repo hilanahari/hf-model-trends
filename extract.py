@@ -1,16 +1,26 @@
 import datetime
 import json
 from pathlib import Path
+import time
 
 import requests
 
 
 def fetch_models(limit):
     params = {"sort": "downloads", "limit": limit}
+    for attempt in range(3):
+        try:
+            res = requests.get(
+                "https://huggingface.co/api/models", params=params, timeout=10
+            )
+            res.raise_for_status()
+            return res.json()
 
-    res = requests.get("https://huggingface.co/api/models", params=params, timeout=10)
-    res.raise_for_status()
-    return res.json()
+        except requests.exceptions.RequestException as e:
+            if attempt == 2:
+                raise
+            print(f"Attempt {attempt+1}, Exception: {e}")
+            time.sleep(5)
 
 
 def save_raw(models):

@@ -8,7 +8,7 @@ import requests
 def fetch_models(limit):
     params = {"sort": "downloads", "limit": limit}
 
-    res = requests.get("https://huggingface.co/api/modelsss", params=params, timeout=10)
+    res = requests.get("https://huggingface.co/api/models", params=params, timeout=10)
     res.raise_for_status()
     return res.json()
 

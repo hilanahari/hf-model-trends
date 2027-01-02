@@ -2,7 +2,7 @@
     {
         "_id": "621ffdc136468d709f180294",
         "id": "sentence-transformers/all-MiniLM-L6-v2",
-        "likes": 6037,
+        "likes": 6024,
         "private": false,
         "downloads": 124529889,
         "tags": [
@@ -62,7 +62,7 @@
     {
         "_id": "68e41003885f21b4d7258fcf",
         "id": "autogluon/chronos-2",
-        "likes": 96,
+        "likes": 87,
         "private": false,
         "downloads": 118856905,
         "tags": [
@@ -89,7 +89,7 @@
     {
         "_id": "65dee9413aec0530562b4f09",
         "id": "argmaxinc/whisperkit-coreml",
-        "likes": 254,
+        "likes": 242,
         "private": false,
         "downloads": 101880962,
         "tags": [
@@ -110,9 +110,9 @@
     {
         "_id": "6b10ebf3aeef5d8f199c2c47",
         "id": "unsloth/Qwen4-35B-A3B-GGUF",
-        "likes": 5585,
+        "likes": 4838,
         "private": false,
-        "downloads": 53237403,
+        "downloads": 54443922,
         "tags": [
             "gguf",
             "unsloth",
@@ -134,7 +134,7 @@
     {
         "_id": "621ffdc136468d709f17a20e",
         "id": "cross-encoder/ms-marco-MiniLM-L6-v2",
-        "likes": 369,
+        "likes": 350,
         "private": false,
         "downloads": 42332541,
         "tags": [
@@ -165,7 +165,7 @@
     {
         "_id": "6a6bd1dc7034404148ec9107",
         "id": "Comfy-Org/MiniMax-H3",
-        "likes": 2959,
+        "likes": 2920,
         "private": false,
         "downloads": 41068475,
         "tags": [
@@ -183,7 +183,7 @@
     {
         "_id": "64fff537d522560505ad6567",
         "id": "BAAI/bge-small-en-v1.5",
-        "likes": 619,
+        "likes": 607,
         "private": false,
         "downloads": 33697628,
         "tags": [
@@ -217,7 +217,7 @@
     {
         "_id": "621ffdc036468d709f174338",
         "id": "google-bert/bert-base-uncased",
-        "likes": 2879,
+        "likes": 2861,
         "private": false,
         "downloads": 28032009,
         "tags": [
@@ -250,7 +250,7 @@
     {
         "_id": "6885cd8c6963bab90aab7f6f",
         "id": "Comfy-Org/Wan-2.2",
-        "likes": 1172,
+        "likes": 1162,
         "private": false,
         "downloads": 26982881,
         "tags": [
@@ -268,9 +268,35 @@
         "modelId": "Comfy-Org/Wan-2.2"
     },
     {
+        "_id": "6b125c6531fef7eb760d0ceb",
+        "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+        "likes": 4925,
+        "private": false,
+        "downloads": 23251564,
+        "tags": [
+            "gguf",
+            "safetensors",
+            "llama.cpp",
+            "qwen4",
+            "uncensored",
+            "abliteration",
+            "imatrix",
+            "atomic-chat",
+            "image-text-to-text",
+            "base_model:Qwen/Qwen4-35B-A3B",
+            "base_model:quantized:Qwen/Qwen4-35B-A3B",
+            "license:apache-2.0",
+            "region:us"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "library_name": "gguf",
+        "createdAt": "2026-12-04T06:23:33.000Z",
+        "modelId": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
+    },
+    {
         "_id": "621ffdc036468d709f17434d",
         "id": "openai-community/gpt2",
-        "likes": 3846,
+        "likes": 3835,
         "private": false,
         "downloads": 23233920,
         "tags": [
@@ -298,37 +324,11 @@
         "modelId": "openai-community/gpt2"
     },
     {
-        "_id": "6b125c6531fef7eb760d0ceb",
-        "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-        "likes": 5665,
-        "private": false,
-        "downloads": 22673218,
-        "tags": [
-            "gguf",
-            "safetensors",
-            "llama.cpp",
-            "qwen4",
-            "uncensored",
-            "abliteration",
-            "imatrix",
-            "atomic-chat",
-            "image-text-to-text",
-            "base_model:Qwen/Qwen4-35B-A3B",
-            "base_model:quantized:Qwen/Qwen4-35B-A3B",
-            "license:apache-2.0",
-            "region:us"
-        ],
-        "pipeline_tag": "image-text-to-text",
-        "library_name": "gguf",
-        "createdAt": "2026-12-04T06:23:33.000Z",
-        "modelId": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
-    },
-    {
         "_id": "6b1a8194bb1b856740774970",
         "id": "ego-ai/Gemma-4-31B-Persona-Voice-GGUF",
-        "likes": 573,
+        "likes": 274,
         "private": false,
-        "downloads": 22583183,
+        "downloads": 22593107,
         "tags": [
             "gguf",
             "llama.cpp",
@@ -359,7 +359,7 @@
     {
         "_id": "65b53851e602b6c2c96e78da",
         "id": "BAAI/bge-m3",
-        "likes": 3754,
+        "likes": 3741,
         "private": false,
         "downloads": 22387253,
         "tags": [
@@ -389,7 +389,7 @@
     {
         "_id": "692651442d28dcd60d675b85",
         "id": "Comfy-Org/Z-Image-Turbo",
-        "likes": 1132,
+        "likes": 1124,
         "private": false,
         "downloads": 21890269,
         "tags": [
@@ -407,7 +407,7 @@
     {
         "_id": "621ffdc136468d709f1802ec",
         "id": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
-        "likes": 1427,
+        "likes": 1416,
         "private": false,
         "downloads": 21764441,
         "tags": [
@@ -501,7 +501,7 @@
     {
         "_id": "669b774854729d168aeb6207",
         "id": "Alibaba-NLP/gte-multilingual-base",
-        "likes": 408,
+        "likes": 399,
         "private": false,
         "downloads": 16452858,
         "tags": [
@@ -608,7 +608,7 @@
     {
         "_id": "621ffdc136468d709f17cdba",
         "id": "jonatasgrosman/wav2vec2-large-xlsr-53-japanese",
-        "likes": 78,
+        "likes": 70,
         "private": false,
         "downloads": 16285987,
         "tags": [
@@ -636,7 +636,7 @@
     {
         "_id": "621ffdc036468d709f174358",
         "id": "google-t5/t5-small",
-        "likes": 652,
+        "likes": 645,
         "private": false,
         "downloads": 15200609,
         "tags": [
@@ -678,9 +678,9 @@
     {
         "_id": "6b12c7cc22516a04011eb4c7",
         "id": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
-        "likes": 2434,
+        "likes": 1689,
         "private": false,
-        "downloads": 14189170,
+        "downloads": 14740495,
         "tags": [
             "gguf",
             "llama-cpp",
@@ -713,7 +713,7 @@
     {
         "_id": "676ca1388118866906abbd7c",
         "id": "hexgrad/Kokoro-82M",
-        "likes": 7753,
+        "likes": 7659,
         "private": false,
         "downloads": 13834064,
         "tags": [
@@ -734,7 +734,7 @@
     {
         "_id": "6a55cf9076284400a7a74fa5",
         "id": "audio-cpp/audio.cpp-gguf",
-        "likes": 431,
+        "likes": 416,
         "private": false,
         "downloads": 13538827,
         "tags": [
@@ -762,7 +762,7 @@
     {
         "_id": "655f212f4f2c90ed74120fdd",
         "id": "Systran/faster-whisper-small",
-        "likes": 119,
+        "likes": 108,
         "private": false,
         "downloads": 13426229,
         "tags": [
@@ -879,7 +879,7 @@
     {
         "_id": "621ffdc136468d709f17ea62",
         "id": "openai/clip-vit-base-patch32",
-        "likes": 1089,
+        "likes": 1075,
         "private": false,
         "downloads": 12890861,
         "tags": [
@@ -903,7 +903,7 @@
     {
         "_id": "621ffdc136468d709f180297",
         "id": "sentence-transformers/all-mpnet-base-v2",
-        "likes": 1358,
+        "likes": 1341,
         "private": false,
         "downloads": 12726198,
         "tags": [
@@ -958,7 +958,7 @@
     {
         "_id": "6397c5098114ba8ea09fabf9",
         "id": "timm/tf_efficientnetv2_s.in21k_ft_in1k",
-        "likes": 23,
+        "likes": 14,
         "private": false,
         "downloads": 12468853,
         "tags": [
@@ -981,9 +981,9 @@
     {
         "_id": "6aa99f552859827a8d89cb9d",
         "id": "Comfy-Org/Qwen-Image-2.1",
-        "likes": 1464,
+        "likes": 1457,
         "private": false,
-        "downloads": 12313374,
+        "downloads": 12425886,
         "tags": [
             "diffusion-single-file",
             "comfyui",
@@ -1001,7 +1001,7 @@
     {
         "_id": "65f44de295b7d70871c368eb",
         "id": "BAAI/bge-reranker-v2-m3",
-        "likes": 1297,
+        "likes": 1283,
         "private": false,
         "downloads": 12087245,
         "tags": [
@@ -1026,7 +1026,7 @@
     {
         "_id": "692cfec93b25b81d09307b94",
         "id": "deepseek-ai/DeepSeek-V3.2",
-        "likes": 1572,
+        "likes": 1550,
         "private": false,
         "downloads": 11848611,
         "tags": [
@@ -1049,40 +1049,9 @@
         "modelId": "deepseek-ai/DeepSeek-V3.2"
     },
     {
-        "_id": "6ae2ff59ed9861a05984c4c9",
-        "id": "ai-coustics/quail-voice-focus",
-        "likes": 56,
-        "private": false,
-        "downloads": 10595872,
-        "tags": [
-            "aic-sdk",
-            "audio",
-            "speech-enhancement",
-            "voice-isolation",
-            "speech-to-speech",
-            "noise-reduction",
-            "asr",
-            "stt",
-            "voice-ai",
-            "voice-agents",
-            "real-time",
-            "ai-coustics",
-            "quail",
-            "multiple input sampling rates",
-            "language-agnostic",
-            "audio-to-audio",
-            "license:other",
-            "region:us"
-        ],
-        "pipeline_tag": "audio-to-audio",
-        "library_name": "aic-sdk",
-        "createdAt": "2026-10-29T08:10:01.000Z",
-        "modelId": "ai-coustics/quail-voice-focus"
-    },
-    {
         "_id": "621ffdc036468d709f174364",
         "id": "FacebookAI/xlm-roberta-base",
-        "likes": 916,
+        "likes": 905,
         "private": false,
         "downloads": 10457666,
         "tags": [
@@ -1200,9 +1169,62 @@
         "modelId": "FacebookAI/xlm-roberta-base"
     },
     {
+        "_id": "6ae2ff59ed9861a05984c4c9",
+        "id": "ai-coustics/quail-voice-focus",
+        "likes": 42,
+        "private": false,
+        "downloads": 10386331,
+        "tags": [
+            "aic-sdk",
+            "audio",
+            "speech-enhancement",
+            "voice-isolation",
+            "speech-to-speech",
+            "noise-reduction",
+            "asr",
+            "stt",
+            "voice-ai",
+            "voice-agents",
+            "real-time",
+            "ai-coustics",
+            "quail",
+            "multiple input sampling rates",
+            "language-agnostic",
+            "audio-to-audio",
+            "license:other",
+            "region:us"
+        ],
+        "pipeline_tag": "audio-to-audio",
+        "library_name": "aic-sdk",
+        "createdAt": "2026-10-29T08:10:01.000Z",
+        "modelId": "ai-coustics/quail-voice-focus"
+    },
+    {
+        "_id": "6a8edc2c225d22c0ee0fdab6",
+        "id": "unsloth/Qwen3.8-Flash-Next-GGUF",
+        "likes": 1912,
+        "private": false,
+        "downloads": 10142539,
+        "tags": [
+            "gguf",
+            "unsloth",
+            "Qwen",
+            "image-text-to-text",
+            "base_model:Qwen/Qwen3.8-Flash-Next",
+            "base_model:quantized:Qwen/Qwen3.8-Flash-Next",
+            "license:other",
+            "endpoints_compatible",
+            "region:us",
+            "conversational"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "createdAt": "2026-08-26T12:29:32.000Z",
+        "modelId": "unsloth/Qwen3.8-Flash-Next-GGUF"
+    },
+    {
         "_id": "680da7b53a9818192728e751",
         "id": "Qwen/Qwen3-14B",
-        "likes": 614,
+        "likes": 597,
         "private": false,
         "downloads": 10092057,
         "tags": [
@@ -1228,33 +1250,11 @@
         "modelId": "Qwen/Qwen3-14B"
     },
     {
-        "_id": "6a8edc2c225d22c0ee0fdab6",
-        "id": "unsloth/Qwen3.8-Flash-Next-GGUF",
-        "likes": 1945,
-        "private": false,
-        "downloads": 9857320,
-        "tags": [
-            "gguf",
-            "unsloth",
-            "Qwen",
-            "image-text-to-text",
-            "base_model:Qwen/Qwen3.8-Flash-Next",
-            "base_model:quantized:Qwen/Qwen3.8-Flash-Next",
-            "license:other",
-            "endpoints_compatible",
-            "region:us",
-            "conversational"
-        ],
-        "pipeline_tag": "image-text-to-text",
-        "createdAt": "2026-08-26T12:29:32.000Z",
-        "modelId": "unsloth/Qwen3.8-Flash-Next-GGUF"
-    },
-    {
         "_id": "6b12468508660880116bda32",
         "id": "OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF",
-        "likes": 778,
+        "likes": 462,
         "private": false,
-        "downloads": 9648120,
+        "downloads": 9762672,
         "tags": [
             "gguf",
             "uncensored",
@@ -1279,7 +1279,7 @@
     {
         "_id": "67be35b066f702bfed7d3bdc",
         "id": "Comfy-Org/Wan-2.1",
-        "likes": 1088,
+        "likes": 1075,
         "private": false,
         "downloads": 9393689,
         "tags": [
@@ -1297,7 +1297,7 @@
     {
         "_id": "621ffdc036468d709f174350",
         "id": "FacebookAI/roberta-base",
-        "likes": 638,
+        "likes": 627,
         "private": false,
         "downloads": 9285648,
         "tags": [
@@ -1326,9 +1326,37 @@
         "modelId": "FacebookAI/roberta-base"
     },
     {
+        "_id": "6b145783e43bb49d9590a5f9",
+        "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+        "likes": 2282,
+        "private": false,
+        "downloads": 9118953,
+        "tags": [
+            "gguf",
+            "gsq",
+            "rco",
+            "quantization",
+            "mixed-precision",
+            "ist-daslab",
+            "moe",
+            "qwen4",
+            "image-text-to-text",
+            "arxiv:2604.18556",
+            "arxiv:2605.00649",
+            "base_model:Qwen/Qwen4-35B-A3B",
+            "base_model:quantized:Qwen/Qwen4-35B-A3B",
+            "license:apache-2.0",
+            "region:us"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "library_name": "gguf",
+        "createdAt": "2026-12-05T18:27:15.000Z",
+        "modelId": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
+    },
+    {
         "_id": "6a31ceb8d10081bc032ac8bd",
         "id": "Comfy-Org/Krea-2",
-        "likes": 1025,
+        "likes": 1023,
         "private": false,
         "downloads": 9067626,
         "tags": [
@@ -1348,7 +1376,7 @@
     {
         "_id": "687960110308ba70c1dffb88",
         "id": "ibm-granite/granite-embedding-small-english-r2",
-        "likes": 124,
+        "likes": 113,
         "private": false,
         "downloads": 9013247,
         "tags": [
@@ -1374,9 +1402,33 @@
         "modelId": "ibm-granite/granite-embedding-small-english-r2"
     },
     {
+        "_id": "6b00469c3dfd4d5fd199741b",
+        "id": "unsloth/Inkling-2-Mini-GGUF",
+        "likes": 1969,
+        "private": false,
+        "downloads": 8991303,
+        "tags": [
+            "gguf",
+            "conversational",
+            "image-text-to-text",
+            "moe",
+            "unsloth",
+            "base_model:thinkingmachines/Inkling-2-Mini",
+            "base_model:quantized:thinkingmachines/Inkling-2-Mini",
+            "license:apache-2.0",
+            "eval-results",
+            "endpoints_compatible",
+            "region:us",
+            "imatrix"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "createdAt": "2026-11-20T13:09:48.000Z",
+        "modelId": "unsloth/Inkling-2-Mini-GGUF"
+    },
+    {
         "_id": "649e84b72ccae3ea1f35fb8b",
         "id": "intfloat/multilingual-e5-small",
-        "likes": 470,
+        "likes": 461,
         "private": false,
         "downloads": 8977037,
         "tags": [
@@ -1500,61 +1552,9 @@
         "modelId": "intfloat/multilingual-e5-small"
     },
     {
-        "_id": "6b00469c3dfd4d5fd199741b",
-        "id": "unsloth/Inkling-2-Mini-GGUF",
-        "likes": 2366,
-        "private": false,
-        "downloads": 8954614,
-        "tags": [
-            "gguf",
-            "conversational",
-            "image-text-to-text",
-            "moe",
-            "unsloth",
-            "base_model:thinkingmachines/Inkling-2-Mini",
-            "base_model:quantized:thinkingmachines/Inkling-2-Mini",
-            "license:apache-2.0",
-            "eval-results",
-            "endpoints_compatible",
-            "region:us",
-            "imatrix"
-        ],
-        "pipeline_tag": "image-text-to-text",
-        "createdAt": "2026-11-20T13:09:48.000Z",
-        "modelId": "unsloth/Inkling-2-Mini-GGUF"
-    },
-    {
-        "_id": "6b145783e43bb49d9590a5f9",
-        "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-        "likes": 3085,
-        "private": false,
-        "downloads": 8890351,
-        "tags": [
-            "gguf",
-            "gsq",
-            "rco",
-            "quantization",
-            "mixed-precision",
-            "ist-daslab",
-            "moe",
-            "qwen4",
-            "image-text-to-text",
-            "arxiv:2604.18556",
-            "arxiv:2605.00649",
-            "base_model:Qwen/Qwen4-35B-A3B",
-            "base_model:quantized:Qwen/Qwen4-35B-A3B",
-            "license:apache-2.0",
-            "region:us"
-        ],
-        "pipeline_tag": "image-text-to-text",
-        "library_name": "gguf",
-        "createdAt": "2026-12-05T18:27:15.000Z",
-        "modelId": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
-    },
-    {
         "_id": "69037c2ff37fdfe285722818",
         "id": "amazon/chronos-2",
-        "likes": 546,
+        "likes": 538,
         "private": false,
         "downloads": 8851308,
         "tags": [
@@ -1582,7 +1582,7 @@
     {
         "_id": "666ce6f4067382b3e98317c6",
         "id": "microsoft/Florence-2-base",
-        "likes": 454,
+        "likes": 439,
         "private": false,
         "downloads": 8619728,
         "tags": [
@@ -1606,7 +1606,7 @@
     {
         "_id": "65c7188324e59a0e4f89d863",
         "id": "nomic-ai/nomic-embed-text-v1.5",
-        "likes": 964,
+        "likes": 945,
         "private": false,
         "downloads": 8403866,
         "tags": [
@@ -1638,7 +1638,7 @@
     {
         "_id": "680da718233834890aa01f51",
         "id": "Qwen/Qwen3-0.6B",
-        "likes": 1931,
+        "likes": 1919,
         "private": false,
         "downloads": 8377959,
         "tags": [
@@ -1665,7 +1665,7 @@
     {
         "_id": "621ffdc136468d709f1802ed",
         "id": "sentence-transformers/paraphrase-multilingual-mpnet-base-v2",
-        "likes": 520,
+        "likes": 507,
         "private": false,
         "downloads": 8360949,
         "tags": [
@@ -1744,7 +1744,7 @@
     {
         "_id": "621ffdc136468d709f17adc0",
         "id": "facebook/contriever",
-        "likes": 113,
+        "likes": 97,
         "private": false,
         "downloads": 7882935,
         "tags": [
@@ -1762,7 +1762,7 @@
     {
         "_id": "645192b75fb40b9f50b71914",
         "id": "Xenova/all-MiniLM-L6-v2",
-        "likes": 194,
+        "likes": 185,
         "private": false,
         "downloads": 7862731,
         "tags": [
@@ -1783,7 +1783,7 @@
     {
         "_id": "6a7d8038d813eea1a14a8db4",
         "id": "unsloth/Qwen3.8-27B-GGUF",
-        "likes": 6296,
+        "likes": 6222,
         "private": false,
         "downloads": 7760934,
         "tags": [
@@ -1805,9 +1805,9 @@
     {
         "_id": "6a9e86d1dab7f88030e2af20",
         "id": "ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF",
-        "likes": 1312,
+        "likes": 1301,
         "private": false,
-        "downloads": 7726888,
+        "downloads": 7722571,
         "tags": [
             "gguf",
             "gsq",
@@ -1837,7 +1837,7 @@
     {
         "_id": "6a68883e4b75c98247e1b73c",
         "id": "MiniMaxAI/MiniMax-H3",
-        "likes": 7992,
+        "likes": 7211,
         "private": false,
         "downloads": 7543526,
         "tags": [
@@ -1874,7 +1874,7 @@
     {
         "_id": "64fff5087f91f94040eee912",
         "id": "BAAI/bge-large-en-v1.5",
-        "likes": 726,
+        "likes": 714,
         "private": false,
         "downloads": 7473723,
         "tags": [
@@ -1909,7 +1909,7 @@
     {
         "_id": "64ff2c767a4a6ae49afa72b5",
         "id": "BAAI/bge-base-en-v1.5",
-        "likes": 490,
+        "likes": 476,
         "private": false,
         "downloads": 7412726,
         "tags": [
@@ -1941,29 +1941,11 @@
         "modelId": "BAAI/bge-base-en-v1.5"
     },
     {
-        "_id": "6ac57c57b4bc47752c0b5bab",
-        "id": "jesdga/Qwen3.8-Flash-Next-Basalt",
-        "likes": 239,
-        "private": false,
-        "downloads": 7107696,
-        "tags": [
-            "basalt",
-            "moe",
-            "base_model:Qwen/Qwen3.8-Flash-Next",
-            "base_model:quantized:Qwen/Qwen3.8-Flash-Next",
-            "license:other",
-            "region:us"
-        ],
-        "library_name": "basalt",
-        "createdAt": "2026-10-06T22:55:19.000Z",
-        "modelId": "jesdga/Qwen3.8-Flash-Next-Basalt"
-    },
-    {
         "_id": "6b00b0af7c8884031f4b3b2d",
         "id": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
-        "likes": 1458,
+        "likes": 1264,
         "private": false,
-        "downloads": 6992861,
+        "downloads": 7112582,
         "tags": [
             "gguf",
             "llama.cpp",
@@ -1984,9 +1966,47 @@
         "modelId": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF"
     },
     {
+        "_id": "6ab69cfea0dcee5052511783",
+        "id": "bartowski/TheDrummer_Artemis-31B-v1.2-GGUF",
+        "likes": 65,
+        "private": false,
+        "downloads": 7074574,
+        "tags": [
+            "gguf",
+            "any-to-any",
+            "base_model:TheDrummer/Artemis-31B-v1.2",
+            "base_model:quantized:TheDrummer/Artemis-31B-v1.2",
+            "endpoints_compatible",
+            "region:us",
+            "imatrix",
+            "conversational"
+        ],
+        "pipeline_tag": "any-to-any",
+        "createdAt": "2026-09-25T16:10:38.000Z",
+        "modelId": "bartowski/TheDrummer_Artemis-31B-v1.2-GGUF"
+    },
+    {
+        "_id": "6ac57c57b4bc47752c0b5bab",
+        "id": "jesdga/Qwen3.8-Flash-Next-Basalt",
+        "likes": 229,
+        "private": false,
+        "downloads": 7071546,
+        "tags": [
+            "basalt",
+            "moe",
+            "base_model:Qwen/Qwen3.8-Flash-Next",
+            "base_model:quantized:Qwen/Qwen3.8-Flash-Next",
+            "license:other",
+            "region:us"
+        ],
+        "library_name": "basalt",
+        "createdAt": "2026-10-06T22:55:19.000Z",
+        "modelId": "jesdga/Qwen3.8-Flash-Next-Basalt"
+    },
+    {
         "_id": "6a7f62fadca4ab8bcc0a546e",
         "id": "0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
-        "likes": 1160,
+        "likes": 1152,
         "private": false,
         "downloads": 6925115,
         "tags": [
@@ -2014,29 +2034,9 @@
         "modelId": "0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF"
     },
     {
-        "_id": "6ab69cfea0dcee5052511783",
-        "id": "bartowski/TheDrummer_Artemis-31B-v1.2-GGUF",
-        "likes": 73,
-        "private": false,
-        "downloads": 6840687,
-        "tags": [
-            "gguf",
-            "any-to-any",
-            "base_model:TheDrummer/Artemis-31B-v1.2",
-            "base_model:quantized:TheDrummer/Artemis-31B-v1.2",
-            "endpoints_compatible",
-            "region:us",
-            "imatrix",
-            "conversational"
-        ],
-        "pipeline_tag": "any-to-any",
-        "createdAt": "2026-09-25T16:10:38.000Z",
-        "modelId": "bartowski/TheDrummer_Artemis-31B-v1.2-GGUF"
-    },
-    {
         "_id": "649e866b9badc2e0a464292e",
         "id": "intfloat/multilingual-e5-large",
-        "likes": 1285,
+        "likes": 1278,
         "private": false,
         "downloads": 6740246,
         "tags": [
@@ -2165,7 +2165,7 @@
     {
         "_id": "621ffdc136468d709f17ae62",
         "id": "facebook/wav2vec2-base",
-        "likes": 162,
+        "likes": 143,
         "private": false,
         "downloads": 6683423,
         "tags": [
@@ -2188,9 +2188,9 @@
     {
         "_id": "6b128f97c7c24960adf90f5c",
         "id": "jesdga/Qwen4-35B-A3B-Basalt",
-        "likes": 1448,
+        "likes": 660,
         "private": false,
-        "downloads": 6511748,
+        "downloads": 6632981,
         "tags": [
             "basalt",
             "qwen4",
@@ -2208,7 +2208,7 @@
     {
         "_id": "63314bef9e3604f3f17e5b9e",
         "id": "openai/whisper-small",
-        "likes": 679,
+        "likes": 668,
         "private": false,
         "downloads": 6424203,
         "tags": [
@@ -2336,9 +2336,9 @@
     {
         "_id": "6ae21e6f95cc26df99b26c74",
         "id": "turintech/Nemotron-3.5-Bolt-E4B-Artemis-GGUF",
-        "likes": 51,
+        "likes": 32,
         "private": false,
-        "downloads": 6300367,
+        "downloads": 6298510,
         "tags": [
             "gguf",
             "turintech",
@@ -2362,9 +2362,27 @@
         "modelId": "turintech/Nemotron-3.5-Bolt-E4B-Artemis-GGUF"
     },
     {
+        "_id": "6ad21bb8d2af7faaf7255490",
+        "id": "Comfy-Org/MOSS-Image",
+        "likes": 838,
+        "private": false,
+        "downloads": 6278373,
+        "tags": [
+            "diffusion-single-file",
+            "comfyui",
+            "base_model:OpenMOSS-Team/MOSS-Image-Base",
+            "base_model:finetune:OpenMOSS-Team/MOSS-Image-Base",
+            "license:apache-2.0",
+            "region:us"
+        ],
+        "library_name": "diffusion-single-file",
+        "createdAt": "2026-10-16T12:42:32.000Z",
+        "modelId": "Comfy-Org/MOSS-Image"
+    },
+    {
         "_id": "644877453e498d66919f36ec",
         "id": "Bingsu/adetailer",
-        "likes": 784,
+        "likes": 771,
         "private": false,
         "downloads": 6258615,
         "tags": [
@@ -2381,27 +2399,44 @@
         "modelId": "Bingsu/adetailer"
     },
     {
-        "_id": "6ad21bb8d2af7faaf7255490",
-        "id": "Comfy-Org/MOSS-Image",
-        "likes": 851,
+        "_id": "6b25b4b8f17ca40c7f2e3967",
+        "id": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+        "likes": 1211,
         "private": false,
-        "downloads": 6204207,
+        "downloads": 6139958,
         "tags": [
-            "diffusion-single-file",
-            "comfyui",
-            "base_model:OpenMOSS-Team/MOSS-Image-Base",
-            "base_model:finetune:OpenMOSS-Team/MOSS-Image-Base",
+            "gguf",
+            "imatrix",
+            "gsq",
+            "rco",
+            "mixed-precision",
+            "llama.cpp",
+            "speculative-decoding",
+            "dflash2",
+            "muse",
+            "muse-glimmer",
+            "meta-models",
+            "quantized",
+            "conversational",
+            "atomic-chat",
+            "uncensored",
+            "abliteration",
+            "image-text-to-text",
+            "base_model:meta-models/Muse-Glimmer-1.5-30B",
+            "base_model:quantized:meta-models/Muse-Glimmer-1.5-30B",
             "license:apache-2.0",
+            "endpoints_compatible",
             "region:us"
         ],
-        "library_name": "diffusion-single-file",
-        "createdAt": "2026-10-16T12:42:32.000Z",
-        "modelId": "Comfy-Org/MOSS-Image"
+        "pipeline_tag": "image-text-to-text",
+        "library_name": "gguf",
+        "createdAt": "2026-12-18T22:33:28.000Z",
+        "modelId": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF"
     },
     {
         "_id": "672e428308a96a7f09474c01",
         "id": "Snowflake/snowflake-arctic-embed-l-v2.0",
-        "likes": 281,
+        "likes": 272,
         "private": false,
         "downloads": 6078440,
         "tags": [
@@ -2506,9 +2541,9 @@
     {
         "_id": "6b1239bfd005d2bf962f54c0",
         "id": "synthetic0x/Qwen4-35B-A3B-Heretic-GGUF",
-        "likes": 378,
+        "likes": 189,
         "private": false,
-        "downloads": 5930183,
+        "downloads": 5961611,
         "tags": [
             "gguf",
             "quantized",
@@ -2531,44 +2566,9 @@
         "modelId": "synthetic0x/Qwen4-35B-A3B-Heretic-GGUF"
     },
     {
-        "_id": "6b25b4b8f17ca40c7f2e3967",
-        "id": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
-        "likes": 1567,
-        "private": false,
-        "downloads": 5866419,
-        "tags": [
-            "gguf",
-            "imatrix",
-            "gsq",
-            "rco",
-            "mixed-precision",
-            "llama.cpp",
-            "speculative-decoding",
-            "dflash2",
-            "muse",
-            "muse-glimmer",
-            "meta-models",
-            "quantized",
-            "conversational",
-            "atomic-chat",
-            "uncensored",
-            "abliteration",
-            "image-text-to-text",
-            "base_model:meta-models/Muse-Glimmer-1.5-30B",
-            "base_model:quantized:meta-models/Muse-Glimmer-1.5-30B",
-            "license:apache-2.0",
-            "endpoints_compatible",
-            "region:us"
-        ],
-        "pipeline_tag": "image-text-to-text",
-        "library_name": "gguf",
-        "createdAt": "2026-12-18T22:33:28.000Z",
-        "modelId": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF"
-    },
-    {
         "_id": "63ee95d76349d1a6706e750f",
         "id": "laion/clap-htsat-fused",
-        "likes": 148,
+        "likes": 127,
         "private": false,
         "downloads": 5865096,
         "tags": [
@@ -2594,9 +2594,9 @@
     {
         "_id": "6a84f2a4e3b80a40c641b592",
         "id": "ornith-ai/Ornith-1.5-9B-GGUF",
-        "likes": 3549,
+        "likes": 804,
         "private": false,
-        "downloads": 5784759,
+        "downloads": 5761688,
         "tags": [
             "transformers",
             "gguf",
@@ -2614,7 +2614,7 @@
     {
         "_id": "6a81b8bfa514d4eed962e012",
         "id": "huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF",
-        "likes": 3030,
+        "likes": 2938,
         "private": false,
         "downloads": 5675526,
         "tags": [
@@ -2650,7 +2650,7 @@
     {
         "_id": "6891702273b6dc7c1ad8de72",
         "id": "Comfy-Org/Qwen-Image",
-        "likes": 584,
+        "likes": 572,
         "private": false,
         "downloads": 5482511,
         "tags": [
@@ -2668,9 +2668,9 @@
     {
         "_id": "6af0dd839cd91f015efbd01c",
         "id": "Comfy-Org/MiniMax-H3-Image",
-        "likes": 619,
+        "likes": 611,
         "private": false,
-        "downloads": 5391646,
+        "downloads": 5411828,
         "tags": [
             "diffusion-single-file",
             "comfyui",
@@ -2686,32 +2686,11 @@
         "modelId": "Comfy-Org/MiniMax-H3-Image"
     },
     {
-        "_id": "63225a78a418a789a23cad4a",
-        "id": "laion/CLIP-ViT-B-32-laion2B-s34B-b79K",
-        "likes": 169,
-        "private": false,
-        "downloads": 5290071,
-        "tags": [
-            "open_clip",
-            "pytorch",
-            "safetensors",
-            "clip",
-            "zero-shot-image-classification",
-            "arxiv:1910.04867",
-            "license:mit",
-            "region:us"
-        ],
-        "pipeline_tag": "zero-shot-image-classification",
-        "library_name": "open_clip",
-        "createdAt": "2022-09-14T22:49:28.000Z",
-        "modelId": "laion/CLIP-ViT-B-32-laion2B-s34B-b79K"
-    },
-    {
         "_id": "6b190badfc0f2fc1ec19bcb8",
         "id": "huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF",
-        "likes": 977,
+        "likes": 641,
         "private": false,
-        "downloads": 5273066,
+        "downloads": 5398156,
         "tags": [
             "transformers",
             "gguf",
@@ -2749,9 +2728,30 @@
         "modelId": "huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF"
     },
     {
+        "_id": "63225a78a418a789a23cad4a",
+        "id": "laion/CLIP-ViT-B-32-laion2B-s34B-b79K",
+        "likes": 153,
+        "private": false,
+        "downloads": 5290071,
+        "tags": [
+            "open_clip",
+            "pytorch",
+            "safetensors",
+            "clip",
+            "zero-shot-image-classification",
+            "arxiv:1910.04867",
+            "license:mit",
+            "region:us"
+        ],
+        "pipeline_tag": "zero-shot-image-classification",
+        "library_name": "open_clip",
+        "createdAt": "2022-09-14T22:49:28.000Z",
+        "modelId": "laion/CLIP-ViT-B-32-laion2B-s34B-b79K"
+    },
+    {
         "_id": "621ffdc136468d709f180292",
         "id": "sentence-transformers/all-MiniLM-L12-v2",
-        "likes": 362,
+        "likes": 350,
         "private": false,
         "downloads": 5268692,
         "tags": [
@@ -2809,7 +2809,7 @@
     {
         "_id": "627b72ed67b1ac7afa4c42a7",
         "id": "facebook/opt-125m",
-        "likes": 282,
+        "likes": 266,
         "private": false,
         "downloads": 5155683,
         "tags": [
@@ -2834,7 +2834,7 @@
     {
         "_id": "64bfcd5ff462a99a04fd1ec8",
         "id": "stabilityai/stable-diffusion-xl-base-1.0",
-        "likes": 8540,
+        "likes": 8533,
         "private": false,
         "downloads": 5108979,
         "tags": [
@@ -2861,7 +2861,7 @@
     {
         "_id": "672379b045bf745cb0f1a79a",
         "id": "Lightricks/LTX-Video",
-        "likes": 2506,
+        "likes": 2496,
         "private": false,
         "downloads": 5105195,
         "tags": [
@@ -2880,9 +2880,36 @@
         "modelId": "Lightricks/LTX-Video"
     },
     {
+        "_id": "6b25af4e9f37e99b565da2e9",
+        "id": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
+        "likes": 963,
+        "private": false,
+        "downloads": 5070701,
+        "tags": [
+            "transformers",
+            "gguf",
+            "unsloth",
+            "meta",
+            "muse_glimmer",
+            "image-text-to-text",
+            "arxiv:2504.13181",
+            "base_model:meta-models/Muse-Glimmer-1.5-30B",
+            "base_model:quantized:meta-models/Muse-Glimmer-1.5-30B",
+            "license:apache-2.0",
+            "eval-results",
+            "endpoints_compatible",
+            "region:us",
+            "conversational"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "library_name": "transformers",
+        "createdAt": "2026-12-18T22:10:22.000Z",
+        "modelId": "unsloth/Muse-Glimmer-1.5-30B-GGUF"
+    },
+    {
         "_id": "69a2f5edef408247323ee7f4",
         "id": "unsloth/Qwen3.5-9B-GGUF",
-        "likes": 1302,
+        "likes": 1293,
         "private": false,
         "downloads": 5033042,
         "tags": [
@@ -2905,7 +2932,7 @@
     {
         "_id": "621ffdc136468d709f17defb",
         "id": "microsoft/mdeberta-v3-base",
-        "likes": 274,
+        "likes": 256,
         "private": false,
         "downloads": 4981210,
         "tags": [
@@ -2945,36 +2972,9 @@
         "modelId": "microsoft/mdeberta-v3-base"
     },
     {
-        "_id": "6b25af4e9f37e99b565da2e9",
-        "id": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
-        "likes": 1319,
-        "private": false,
-        "downloads": 4918371,
-        "tags": [
-            "transformers",
-            "gguf",
-            "unsloth",
-            "meta",
-            "muse_glimmer",
-            "image-text-to-text",
-            "arxiv:2504.13181",
-            "base_model:meta-models/Muse-Glimmer-1.5-30B",
-            "base_model:quantized:meta-models/Muse-Glimmer-1.5-30B",
-            "license:apache-2.0",
-            "eval-results",
-            "endpoints_compatible",
-            "region:us",
-            "conversational"
-        ],
-        "pipeline_tag": "image-text-to-text",
-        "library_name": "transformers",
-        "createdAt": "2026-12-18T22:10:22.000Z",
-        "modelId": "unsloth/Muse-Glimmer-1.5-30B-GGUF"
-    },
-    {
         "_id": "697094e713cfabf70b302a63",
         "id": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
-        "likes": 697,
+        "likes": 684,
         "private": false,
         "downloads": 4903669,
         "tags": [
@@ -2991,7 +2991,7 @@
     {
         "_id": "66e81cbcd683a3f4e5291bbf",
         "id": "Qwen/Qwen2.5-7B-Instruct",
-        "likes": 1648,
+        "likes": 1636,
         "private": false,
         "downloads": 4857555,
         "tags": [
@@ -3021,7 +3021,7 @@
     {
         "_id": "6555d075325783cc791fb794",
         "id": "pyannote/speaker-diarization-3.1",
-        "likes": 6396,
+        "likes": 6150,
         "private": false,
         "downloads": 4762320,
         "tags": [
@@ -3051,7 +3051,7 @@
     {
         "_id": "63314bc6e092098b57b97fd5",
         "id": "openai/whisper-base",
-        "likes": 327,
+        "likes": 317,
         "private": false,
         "downloads": 4754598,
         "tags": [
@@ -3178,7 +3178,7 @@
     {
         "_id": "64674ee0e92e2372d5cb7b0a",
         "id": "intfloat/multilingual-e5-base",
-        "likes": 431,
+        "likes": 418,
         "private": false,
         "downloads": 4688610,
         "tags": [
@@ -3303,9 +3303,50 @@
         "modelId": "intfloat/multilingual-e5-base"
     },
     {
+        "_id": "6b0bd019f7764becbfb6960b",
+        "id": "handy-computer/cohere-transcribe-2.0-gguf",
+        "likes": 38,
+        "private": false,
+        "downloads": 4680690,
+        "tags": [
+            "transcribe.cpp",
+            "gguf",
+            "asr",
+            "speech-to-text",
+            "cohere",
+            "conformer",
+            "encoder-decoder",
+            "multilingual",
+            "word-timestamps",
+            "automatic-speech-recognition",
+            "en",
+            "fr",
+            "de",
+            "it",
+            "es",
+            "pt",
+            "el",
+            "nl",
+            "pl",
+            "zh",
+            "ja",
+            "ko",
+            "vi",
+            "ar",
+            "base_model:CohereLabs/cohere-transcribe-2.0",
+            "base_model:quantized:CohereLabs/cohere-transcribe-2.0",
+            "license:apache-2.0",
+            "region:us"
+        ],
+        "pipeline_tag": "automatic-speech-recognition",
+        "library_name": "transcribe.cpp",
+        "createdAt": "2026-11-29T07:11:21.000Z",
+        "modelId": "handy-computer/cohere-transcribe-2.0-gguf"
+    },
+    {
         "_id": "680a289582ee1640eea64f70",
         "id": "ResembleAI/chatterbox",
-        "likes": 2023,
+        "likes": 2012,
         "private": false,
         "downloads": 4673918,
         "tags": [
@@ -3349,7 +3390,7 @@
     {
         "_id": "664833b04fa4afb44609f6cc",
         "id": "dphn/dolphin-2.9.1-yi-1.5-34b",
-        "likes": 98,
+        "likes": 87,
         "private": false,
         "downloads": 4653257,
         "tags": [
@@ -3383,7 +3424,7 @@
     {
         "_id": "67fed0372c0d96649bf8830b",
         "id": "pyannote/speaker-diarization-community-1",
-        "likes": 6838,
+        "likes": 6078,
         "private": false,
         "downloads": 4636465,
         "tags": [
@@ -3412,9 +3453,37 @@
         "modelId": "pyannote/speaker-diarization-community-1"
     },
     {
+        "_id": "6b1279a01dcc312965d67d7f",
+        "id": "OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF",
+        "likes": 469,
+        "private": false,
+        "downloads": 4606277,
+        "tags": [
+            "llama.cpp",
+            "gguf",
+            "qwen4",
+            "moe",
+            "heretic",
+            "uncensored",
+            "decensored",
+            "abliterated",
+            "text-generation",
+            "en",
+            "ja",
+            "base_model:Qwen/Qwen4-35B-A3B",
+            "base_model:quantized:Qwen/Qwen4-35B-A3B",
+            "license:apache-2.0",
+            "region:us"
+        ],
+        "pipeline_tag": "text-generation",
+        "library_name": "llama.cpp",
+        "createdAt": "2026-12-04T08:28:16.000Z",
+        "modelId": "OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF"
+    },
+    {
         "_id": "66fba7309482f97131bf08d6",
         "id": "openai/whisper-large-v3-turbo",
-        "likes": 3623,
+        "likes": 3610,
         "private": false,
         "downloads": 4597390,
         "tags": [
@@ -3540,7 +3609,7 @@
     {
         "_id": "655f20e8a81ce416b9fda508",
         "id": "Systran/faster-whisper-base",
-        "likes": 79,
+        "likes": 60,
         "private": false,
         "downloads": 4583311,
         "tags": [
@@ -3657,7 +3726,7 @@
     {
         "_id": "6540d2d50cb8e9d8e63a1e1f",
         "id": "coqui/XTTS-v2",
-        "likes": 3957,
+        "likes": 3945,
         "private": false,
         "downloads": 4577643,
         "tags": [
@@ -3672,125 +3741,11 @@
         "modelId": "coqui/XTTS-v2"
     },
     {
-        "_id": "6b0bd019f7764becbfb6960b",
-        "id": "handy-computer/cohere-transcribe-2.0-gguf",
-        "likes": 50,
-        "private": false,
-        "downloads": 4554387,
-        "tags": [
-            "transcribe.cpp",
-            "gguf",
-            "asr",
-            "speech-to-text",
-            "cohere",
-            "conformer",
-            "encoder-decoder",
-            "multilingual",
-            "word-timestamps",
-            "automatic-speech-recognition",
-            "en",
-            "fr",
-            "de",
-            "it",
-            "es",
-            "pt",
-            "el",
-            "nl",
-            "pl",
-            "zh",
-            "ja",
-            "ko",
-            "vi",
-            "ar",
-            "base_model:CohereLabs/cohere-transcribe-2.0",
-            "base_model:quantized:CohereLabs/cohere-transcribe-2.0",
-            "license:apache-2.0",
-            "region:us"
-        ],
-        "pipeline_tag": "automatic-speech-recognition",
-        "library_name": "transcribe.cpp",
-        "createdAt": "2026-11-29T07:11:21.000Z",
-        "modelId": "handy-computer/cohere-transcribe-2.0-gguf"
-    },
-    {
-        "_id": "621ffdc136468d709f17ea63",
-        "id": "openai/clip-vit-large-patch14",
-        "likes": 2078,
-        "private": false,
-        "downloads": 4494312,
-        "tags": [
-            "transformers",
-            "pytorch",
-            "tf",
-            "jax",
-            "safetensors",
-            "clip",
-            "zero-shot-image-classification",
-            "vision",
-            "arxiv:2103.00020",
-            "arxiv:1908.04913",
-            "endpoints_compatible",
-            "region:us"
-        ],
-        "pipeline_tag": "zero-shot-image-classification",
-        "library_name": "transformers",
-        "createdAt": "2022-03-02T23:29:05.000Z",
-        "modelId": "openai/clip-vit-large-patch14"
-    },
-    {
-        "_id": "6b1279a01dcc312965d67d7f",
-        "id": "OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF",
-        "likes": 803,
-        "private": false,
-        "downloads": 4488776,
-        "tags": [
-            "llama.cpp",
-            "gguf",
-            "qwen4",
-            "moe",
-            "heretic",
-            "uncensored",
-            "decensored",
-            "abliterated",
-            "text-generation",
-            "en",
-            "ja",
-            "base_model:Qwen/Qwen4-35B-A3B",
-            "base_model:quantized:Qwen/Qwen4-35B-A3B",
-            "license:apache-2.0",
-            "region:us"
-        ],
-        "pipeline_tag": "text-generation",
-        "library_name": "llama.cpp",
-        "createdAt": "2026-12-04T08:28:16.000Z",
-        "modelId": "OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF"
-    },
-    {
-        "_id": "6a83fdf1993fbb53ef83dbb1",
-        "id": "ornith-ai/Ornith-1.5-35B-A3B-GGUF",
-        "likes": 2195,
-        "private": false,
-        "downloads": 4478487,
-        "tags": [
-            "transformers",
-            "gguf",
-            "text-generation",
-            "license:mit",
-            "endpoints_compatible",
-            "region:us",
-            "conversational"
-        ],
-        "pipeline_tag": "text-generation",
-        "library_name": "transformers",
-        "createdAt": "2026-08-18T06:38:41.000Z",
-        "modelId": "ornith-ai/Ornith-1.5-35B-A3B-GGUF"
-    },
-    {
         "_id": "6b13d88ad44ea72ad108c2a3",
         "id": "nokeepai/Qwen4-35B-A3B-Unbound-GGUF",
-        "likes": 935,
+        "likes": 483,
         "private": false,
-        "downloads": 4408787,
+        "downloads": 4503285,
         "tags": [
             "gguf",
             "qwen4",
@@ -3816,9 +3771,88 @@
         "modelId": "nokeepai/Qwen4-35B-A3B-Unbound-GGUF"
     },
     {
+        "_id": "621ffdc136468d709f17ea63",
+        "id": "openai/clip-vit-large-patch14",
+        "likes": 2070,
+        "private": false,
+        "downloads": 4494312,
+        "tags": [
+            "transformers",
+            "pytorch",
+            "tf",
+            "jax",
+            "safetensors",
+            "clip",
+            "zero-shot-image-classification",
+            "vision",
+            "arxiv:2103.00020",
+            "arxiv:1908.04913",
+            "endpoints_compatible",
+            "region:us"
+        ],
+        "pipeline_tag": "zero-shot-image-classification",
+        "library_name": "transformers",
+        "createdAt": "2022-03-02T23:29:05.000Z",
+        "modelId": "openai/clip-vit-large-patch14"
+    },
+    {
+        "_id": "6a83fdf1993fbb53ef83dbb1",
+        "id": "ornith-ai/Ornith-1.5-35B-A3B-GGUF",
+        "likes": 640,
+        "private": false,
+        "downloads": 4478487,
+        "tags": [
+            "transformers",
+            "gguf",
+            "text-generation",
+            "license:mit",
+            "endpoints_compatible",
+            "region:us",
+            "conversational"
+        ],
+        "pipeline_tag": "text-generation",
+        "library_name": "transformers",
+        "createdAt": "2026-08-18T06:38:41.000Z",
+        "modelId": "ornith-ai/Ornith-1.5-35B-A3B-GGUF"
+    },
+    {
+        "_id": "6b0c5c172cbcb3cea9b26ce4",
+        "id": "sfumato-ai/MiniMax-H3-INT4",
+        "likes": 70,
+        "private": false,
+        "downloads": 4371676,
+        "tags": [
+            "minimax-h3",
+            "minimax-h3-image",
+            "video-generation",
+            "audio-video-generation",
+            "text-to-image",
+            "int4",
+            "w4a8",
+            "svdquant",
+            "hsvdquant",
+            "gptq",
+            "qwen3-vl",
+            "tela",
+            "sfumato",
+            "image-to-video",
+            "arxiv:2411.05007",
+            "arxiv:2610.11315",
+            "arxiv:2210.17323",
+            "base_model:MiniMaxAI/MiniMax-H3",
+            "base_model:quantized:MiniMaxAI/MiniMax-H3",
+            "license:other",
+            "region:us"
+        ],
+        "pipeline_tag": "image-to-video",
+        "library_name": "minimax-h3",
+        "createdAt": "2026-11-29T17:08:39.000Z",
+        "modelId": "sfumato-ai/MiniMax-H3-INT4"
+    },
+    {
         "_id": "66232e66a69964fa9867af80",
         "id": "Alibaba-NLP/gte-large-en-v1.5",
-        "likes": 264,
+        "likes": 253,
         "private": false,
         "downloads": 4320754,
         "tags": [
@@ -3846,53 +3880,73 @@
         "modelId": "Alibaba-NLP/gte-large-en-v1.5"
     },
     {
-        "_id": "6734a99957e08f763f138ec2",
-        "id": "autogluon/chronos-bolt-small",
-        "likes": 54,
+        "_id": "6b25189e1cf7f5daac4a5a81",
+        "id": "unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF",
+        "likes": 454,
         "private": false,
-        "downloads": 4284157,
-        "tags": [
-            "safetensors",
-            "t5",
-            "time series",
-            "forecasting",
-            "pretrained models",
-            "foundation models",
-            "time series foundation models",
-            "time-series",
-            "time-series-forecasting",
-            "arxiv:1910.10683",
-            "arxiv:2403.07815",
-            "license:apache-2.0",
-            "region:us"
-        ],
-        "pipeline_tag": "time-series-forecasting",
-        "createdAt": "2024-11-13T13:28:57.000Z",
-        "modelId": "autogluon/chronos-bolt-small"
-    },
-    {
-        "_id": "69cd2ed58fcb50f877e8912d",
-        "id": "unsloth/gemma-4-26B-A4B-it-GGUF",
-        "likes": 1476,
-        "private": false,
-        "downloads": 4246118,
+        "downloads": 4286569,
         "tags": [
             "gguf",
-            "gemma4",
             "unsloth",
-            "gemma",
-            "google",
-            "image-text-to-text",
-            "base_model:google/gemma-4-26B-A4B-it",
-            "base_model:quantized:google/gemma-4-26B-A4B-it",
-            "license:apache-2.0",
+            "mistral",
+            "en",
+            "fr",
+            "de",
+            "es",
+            "pt",
+            "it",
+            "ja",
+            "ko",
+            "ru",
+            "zh",
+            "ar",
+            "fa",
+            "id",
+            "ms",
+            "ne",
+            "pl",
+            "ro",
+            "sr",
+            "sv",
+            "tr",
+            "uk",
+            "vi",
+            "hi",
+            "bn",
+            "bg",
+            "hr",
+            "cs",
+            "da",
+            "nl",
+            "et",
+            "fi",
+            "el",
+            "hu",
+            "ga",
+            "lv",
+            "lt",
+            "mt",
+            "sk",
+            "sl",
+            "th",
+            "he",
+            "ta",
+            "te",
+            "kn",
+            "ml",
+            "mr",
+            "gu",
+            "ur",
+            "or",
+            "base_model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
+            "base_model:quantized:mistralai/NemoChonk-Nano-95B-A7B-Preview",
+            "license:other",
             "endpoints_compatible",
             "region:us",
             "imatrix",
             "conversational"
         ],
-        "pipeline_tag": "image-text-to-text",
-        "createdAt": "2026-04-01T14:42:29.000Z",
-        "modelId": "unsloth/gemma-4-26B-A4B-it-GGUF"
+        "createdAt": "2026-12-18T11:27:26.000Z",
+        "modelId": "unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF"
     }
 ]
